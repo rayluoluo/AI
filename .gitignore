@@ -1,3 +1,5 @@
 */.env
 */__pycache__/*.pyc
 .venv/
+/07-semantic-kernel/pipeline_storage/
+/.idea/
